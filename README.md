@@ -1,7 +1,8 @@
 # ❄ Frigo connecté — CTF IoT
 
-Un CTF jouable dans le navigateur : tu dois pirater **FrostByte FX-900**, un réfrigérateur connecté (fictif), à l'adresse `10.13.0.233`.
 
+Un CTF jouable dans le navigateur : tu dois pirater **FrostByte FX-900**, un réfrigérateur connecté (fictif), à l'adresse `10.13.0.233`.
+https://vbenji23.github.io/frigo-connecte-ctf/
 Tout se passe dans un faux terminal. Les outils sont les vrais outils d'un pentest IoT, simulés en JavaScript :
 
 | Outil | À quoi il sert ici |

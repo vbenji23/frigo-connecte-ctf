@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Frigo connecté — CTF IoT</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="top">
+  <div class="logo">❄ <b>FROSTBYTE FX-900</b> <span>· CTF « Pirater un frigo connecté »</span></div>
+  <div class="score"><span id="pts">0</span> / 1000 pts</div>
+</header>
+
+<main>
+  <section class="term" aria-label="Terminal">
+    <div class="term-bar"><i></i><i></i><i></i><span>raton@kali — cible 10.13.0.233</span></div>
+    <div id="out" class="out" role="log" aria-live="polite"></div>
+    <form id="ligne" class="ligne" autocomplete="off">
+      <label for="cmd" class="prompt">raton@kali:~$</label>
+      <input id="cmd" spellcheck="false" autocapitalize="off" autofocus>
+    </form>
+  </section>
+
+  <aside class="panel">
+    <div class="frigo" aria-hidden="true">
+      <div class="ecran"><span id="t-ecran">4.2</span>°C</div>
+      <div class="led" id="led"></div>
+    </div>
+    <h2>Drapeaux</h2>
+    <p class="small">Chaque drapeau a la forme <code>FRIGO{...}</code>. Colle-le dans la bonne case.</p>
+    <ol id="defis" class="defis"></ol>
+    <button id="raz" class="raz">Remettre la progression à zéro</button>
+  </aside>
+</main>
+
+<footer>Environnement 100 % simulé dans ton navigateur : aucune commande ne sort sur le réseau. Projet pédagogique.</footer>
+
+<script src="js/moteur.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
